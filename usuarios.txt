@@ -1,0 +1,6 @@
+admin,123,admin,activo
+depor,123,deportista,activo
+director,123,director,activo
+entrenador,123,entrenador,activo
+Maria,12345,Admin,Activo
+Rafael,123,Deportista,Activo
